@@ -1,0 +1,12 @@
+{
+  "name": "travels-measure",
+  "version": "1.0.0",
+  "description": "Measure map load/render times for local index.html",
+  "main": "./scripts/measure_map.js",
+  "scripts": {
+    "measure": "node ./scripts/measure_map.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.4.1"
+  }
+}
